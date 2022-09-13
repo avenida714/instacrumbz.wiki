@@ -30,7 +30,7 @@ Returns all image posted by all users.
   * URL: /api/all
   
 
-## Post an Image
+## Create a post
 
 Create a new post.
 
