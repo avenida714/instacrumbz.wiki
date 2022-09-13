@@ -54,7 +54,7 @@ User can delete owned image/post.
 
 ## Edit a post
 
-User can delete owned image/post.
+User can edit owned image/post.
 
 * Require Authentication: True
 * Request
