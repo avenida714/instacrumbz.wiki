@@ -1,5 +1,3 @@
-# User Stories
-
 # Users
 
 Sign up - As a new visitor to the site, users can create an account using our sign-up form. Signed out users will only be able to view the welcome/splash page. 
@@ -10,7 +8,7 @@ Login In - Users with an account will be able to log in.
 
 Log Out - Users who are logged in can log out and be directed to the splash page. 
 
-## Acceptance Criteria
+## Acceptance Criteria:
 Page should be attractive
 Page should clearly show buttons on the page for each
 Log in, Demo, and signup buttons should be easily accessible
