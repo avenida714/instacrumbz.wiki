@@ -9,12 +9,12 @@ Login In - Users with an account will be able to log in.
 Log Out - Users who are logged in can log out and be directed to the splash page. 
 
 ## Acceptance Criteria:
-Page should be attractive
-Page should clearly show buttons on the page for each
-Log in, Demo, and signup buttons should be easily accessible
+* Page should be attractive
+* Page should clearly show buttons on the page for each
+* Log in, Demo, and signup buttons should be easily accessible
 
 
-# Images (full)
+# Images 
 Logged in users, including the Demo user, can clearly see a button that allows them to create an image post.
 This button will show them a form to input all information needed: image url (or aws later), and a description. A submit button will successfully create the image post once all fields are filled out properly; validations will ensure that data is legitimate, and an error warning will be displayed when it is not.
 
@@ -25,28 +25,28 @@ Logged in users will be able to edit the details of only those posts they have c
 Logged in users will be able to delete image posts that only they have created. 
 
 ## Acceptance Criteria:
-A gallery of posts will display beautifully on a logged in user's feed.
-Users can click on a post in order to see it’s information: a larger image, the description, likes, and comments.
-The profile page of each user will catalog all of their image posts. 
-Logged in users can comment on and/or like posts.
-Logged out users will be redirected to log in; they will not be allowed to like or comment.
-Edit and delete functions will only be enabled if the user is the owner/creator of the image post.
+* A gallery of posts will display beautifully on a logged in user's feed.
+* Users can click on a post in order to see it’s information: a larger image, the description, likes, and comments.
+* The profile page of each user will catalog all of their image posts. 
+* Logged in users can comment on and/or like posts.
+* Logged out users will be redirected to log in; they will not be allowed to like or comment.
+* Edit and delete functions will only be enabled if the user is the owner/creator of the image post.
 
 
 
-# Commenting on Images (full)
+# Commenting on Images 
 Logged in users, including the Demo user, can clearly see a comment field that allows them to comment on an image post.
 A post button will activate when a comment field is no longer empty. This button will successfully allow users to post comments.
 
 Logged in users can read comments posted by themselves and other users. 
 
 ## Acceptance Criteria:
-    All image posts will have an accompanying text field where comments can be made.
-    A post button will become active only when a logged in user has input text.
-    The post button will submit the text field and the user will see their comment.
-    Comments can be deleted if the user is the owner of the comment.
-Comments can be read by anyone, logged in or out.
-An update button will be visible to only those who own the comment. When pressed, users will be allowed to change the text of their comment and resubmit it.
+* All image posts will have an accompanying text field where comments can be made.
+* A post button will become active only when a logged in user has input text.
+* The post button will submit the text field and the user will see their comment.
+* Comments can be deleted if the user is the owner of the comment.
+* Comments can be read by anyone, logged in or out.
+* An update button will be visible to only those who own the comment. When pressed, users will be allowed to change the text of their comment and resubmit it.
 
 
 
@@ -55,9 +55,9 @@ Logged in users, including the Demo user, can like image posts by clicking on a 
 Users can only like a post one time.
 
 ## Acceptance Criteria:
-    Likes will only be functional when a user is logged in.
-    Image posts will maintain a dynamic tally of their likes.
-    A user cannot like a post more than once.
+* Likes will only be functional when a user is logged in.
+* Image posts will maintain a dynamic tally of their likes.
+* A user cannot like a post more than once.
 
 # Following and photo feed
 All logged in users will have a photo feed which will be populated by image posts from users they follow.
@@ -66,6 +66,6 @@ Users will be able to unfollow a user by clicking the same icon.
 Users will keep a tally of other users who follow them.
 
 ## Acceptance Criteria: 
-    Following can only be done by a logged in user.
-    User profiles will keep a tally of other users who follow them.
-    A user’s feed will be populated by posts from other users they follow. 
+* Following can only be done by a logged in user.
+* User profiles will keep a tally of other users who follow them.
+* A user’s feed will be populated by posts from other users they follow. 
