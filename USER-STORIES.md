@@ -10,7 +10,7 @@ Login In - Users with an account will be able to log in.
 
 Log Out - Users who are logged in can log out and be directed to the splash page. 
 
-Acceptance Criteria
+## Acceptance Criteria
 Page should be attractive
 Page should clearly show buttons on the page for each
 Log in, Demo, and signup buttons should be easily accessible
@@ -26,7 +26,7 @@ Logged in users will be able to edit the details of only those posts they have c
 
 Logged in users will be able to delete image posts that only they have created. 
 
-Acceptance Criteria:
+## Acceptance Criteria:
 A gallery of posts will display beautifully on a logged in user's feed.
 Users can click on a post in order to see it’s information: a larger image, the description, likes, and comments.
 The profile page of each user will catalog all of their image posts. 
@@ -42,7 +42,7 @@ A post button will activate when a comment field is no longer empty. This button
 
 Logged in users can read comments posted by themselves and other users. 
 
-Acceptance Criteria:
+## Acceptance Criteria:
     All image posts will have an accompanying text field where comments can be made.
     A post button will become active only when a logged in user has input text.
     The post button will submit the text field and the user will see their comment.
@@ -56,7 +56,7 @@ An update button will be visible to only those who own the comment. When pressed
 Logged in users, including the Demo user, can like image posts by clicking on a like icon. Users can click the same icon to effectively ‘unlike’ the post, removing the like. Users can only unlike posts of their own likes. All image posts will show a tally of their likes. This tally will increment by one when a user likes a post; it will decrement by one when the same user decides to unlike a post. 
 Users can only like a post one time.
 
-Acceptance Criteria:
+## Acceptance Criteria:
     Likes will only be functional when a user is logged in.
     Image posts will maintain a dynamic tally of their likes.
     A user cannot like a post more than once.
@@ -67,7 +67,7 @@ Logged in users, including the Demo user, can follow other users by clicking a f
 Users will be able to unfollow a user by clicking the same icon.
 Users will keep a tally of other users who follow them.
 
-Acceptance Criteria: 
+## Acceptance Criteria: 
     Following can only be done by a logged in user.
     User profiles will keep a tally of other users who follow them.
     A user’s feed will be populated by posts from other users they follow. 
