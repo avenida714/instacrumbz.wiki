@@ -1,6 +1,6 @@
 # User Stories
 
-Users
+# Users
 
 Sign up - As a new visitor to the site, users can create an account using our sign-up form. Signed out users will only be able to view the welcome/splash page. 
 
@@ -16,7 +16,7 @@ Page should clearly show buttons on the page for each
 Log in, Demo, and signup buttons should be easily accessible
 
 
-Images (full)
+# Images (full)
 Logged in users, including the Demo user, can clearly see a button that allows them to create an image post.
 This button will show them a form to input all information needed: image url (or aws later), and a description. A submit button will successfully create the image post once all fields are filled out properly; validations will ensure that data is legitimate, and an error warning will be displayed when it is not.
 
@@ -36,11 +36,7 @@ Edit and delete functions will only be enabled if the user is the owner/creator 
 
 
 
-
-
-
-
-Commenting on Images (full)
+# Commenting on Images (full)
 Logged in users, including the Demo user, can clearly see a comment field that allows them to comment on an image post.
 A post button will activate when a comment field is no longer empty. This button will successfully allow users to post comments.
 
@@ -56,7 +52,7 @@ An update button will be visible to only those who own the comment. When pressed
 
 
 
-Likes (is this a crud?)
+# Likes 
 Logged in users, including the Demo user, can like image posts by clicking on a like icon. Users can click the same icon to effectively ‘unlike’ the post, removing the like. Users can only unlike posts of their own likes. All image posts will show a tally of their likes. This tally will increment by one when a user likes a post; it will decrement by one when the same user decides to unlike a post. 
 Users can only like a post one time.
 
@@ -65,7 +61,7 @@ Acceptance Criteria:
     Image posts will maintain a dynamic tally of their likes.
     A user cannot like a post more than once.
 
-Following and photo feed
+# Following and photo feed
 All logged in users will have a photo feed which will be populated by image posts from users they follow.
 Logged in users, including the Demo user, can follow other users by clicking a follow icon.
 Users will be able to unfollow a user by clicking the same icon.
