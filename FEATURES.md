@@ -5,31 +5,30 @@
 * Users without an account can demo the application through a demo account
 * While logged in, users can expect to host a spot and leave reviews
 
-# Feature 1: Images 
+# Feature 1: Images/Posts 
 ### Viewing __________
-* TEST
-* TEST
-* TEST
-* TEST
+* Logged in users can *create* a post
+* Users can *read* a post, or all posts of a user
+* Logged in users can *update* a post they own.
+* Logged in users can *delete* a post they own. 
 
-# Feature 2: Likes
+# Feature 2: Commenting on Images 
 ### Viewing __________
-* TEST
-* TEST
-* TEST
-* TEST
+* Logged in users can *create* a comment on any post.
+* Users can *read* comments from other users.
+* Logged in users can *update* comments they own.
+* Logged in users can *delete* comments they own.
 
-# Feature 3: Commenting on Images 
+# Feature 3: Likes
 ### Viewing __________
-* TEST
-* TEST
-* TEST
-* TEST
+* Logged in users can like posts.
+* Logged in users can change their minds and unlike posts.
+
 
 # Feature 4: Following & Photo feed
 ### Viewing __________
-* TEST
-* TEST
-* TEST
-* TEST
+* Logged in users can follow other users.
+* Logged in users can change their minds and unfollow users.
+* Logged in users will see photos of those users they follow. 
+* Logged in users can see who follows them, and who they follow. 
 
