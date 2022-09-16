@@ -3,7 +3,7 @@
 * A user can sign up and login in to the application
 * A user can log out of the application
 * Users without an account can demo the application through a demo account
-* While logged in, users can expect to host a spot and leave reviews
+* While logged in, users can expect to create posts and leave comments.
 
 # Feature 1: Images/Posts 
 ### Viewing __________
