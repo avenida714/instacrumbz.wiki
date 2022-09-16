@@ -1,6 +1,6 @@
 ## Database Schema 
 
-![image](https://user-images.githubusercontent.com/14317966/190677803-56ba8b8f-845d-4850-8039-34b7ce3d305a.png)
+![image](https://user-images.githubusercontent.com/14317966/190715155-dd184efe-4019-420b-95ed-a0cffaf2869f.png)
 
 
 ```
@@ -37,10 +37,10 @@ Table Comments {
     updated_at datetime
 }
 
-Table Followers {
+Table Follows {
     id integer [primary key]
-    user_id integer [ref: > Users.id]
-    follows_id integer [ref: > Users.id]
+    follower_id integer [ref: > Users.id]
+    followed_id integer [ref: > Users.id]
 }
 
 Table Likes {
