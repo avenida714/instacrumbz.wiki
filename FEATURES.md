@@ -6,27 +6,27 @@
 * While logged in, users can expect to create posts and leave comments.
 
 # Feature 1: Images/Posts 
-### Viewing __________
+### Expected experience for a user when viewing images and posts: 
 * Logged in users can *create* a post
 * Users can *read* a post, or all posts of a user
 * Logged in users can *update* a post they own.
 * Logged in users can *delete* a post they own. 
 
 # Feature 2: Commenting on Images 
-### Viewing __________
+### Expected experience for a user when interacting with comments:
 * Logged in users can *create* a comment on any post.
 * Users can *read* comments from other users.
 * Logged in users can *update* comments they own.
 * Logged in users can *delete* comments they own.
 
 # Feature 3: Likes
-### Viewing __________
+### Expected experience for a user when interacting with likes:
 * Logged in users can like posts.
 * Logged in users can change their minds and unlike posts.
 
 
 # Feature 4: Following & Photo feed
-### Viewing __________
+### Expected experience for a users followings and photo feed:
 * Logged in users can follow other users.
 * Logged in users can change their minds and unfollow users.
 * Logged in users will see photos of those users they follow. 
